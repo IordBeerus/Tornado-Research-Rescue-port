@@ -1,0 +1,35 @@
+{
+  "WebBuild.data": {"size": 498718970, "parts": [
+    {"name": "data.000.bin", "size": 20000000, "sha256": "0a2ed719179380ef5db38edde3769c14bce326f5f89c6d320aabd7ab5245986f"},
+    {"name": "data.001.bin", "size": 20000000, "sha256": "9aca768c7ae63ed4a6e6899055094cfea2d5a1327b38a52f66fbd74a3008604b"},
+    {"name": "data.002.bin", "size": 20000000, "sha256": "469841e9a9d613eb941f10a8310771ea0a16d85f494cc8726cf97a71eb9fc4f7"},
+    {"name": "data.003.bin", "size": 20000000, "sha256": "53e1edaee7c8dfe6164855edb64fdcfb0304018c24f89e3480c7c71cbcc4f72a"},
+    {"name": "data.004.bin", "size": 20000000, "sha256": "3a8ea0735170500f65712a730e35a369a26e0588947de0ae36b37dce1c063235"},
+    {"name": "data.005.bin", "size": 20000000, "sha256": "963294b6dd9cd6a2673e3d0fc0535c13cedddba6992792eeffde935332dfa4c9"},
+    {"name": "data.006.bin", "size": 20000000, "sha256": "2472e164391e70fbea73708ff15da90d5cb0af4ece56e94fd56830355ee748fe"},
+    {"name": "data.007.bin", "size": 20000000, "sha256": "6439d5b819f259b6752e15019e4cd076a4c3be4d9e4429f60ac95ad525ddfd6b"},
+    {"name": "data.008.bin", "size": 20000000, "sha256": "65726caf7e201e629254c5331357f63ab1bf96d89186546729262465608c6a51"},
+    {"name": "data.009.bin", "size": 20000000, "sha256": "a824d88c453b6470810be0d2697f64ed1441581dc293e9994ebb70e7e96077c9"},
+    {"name": "data.010.bin", "size": 20000000, "sha256": "5fbf78add0520c30dd49a0688d1d1953e9f42c2219604988530f5c0bcd8b9a65"},
+    {"name": "data.011.bin", "size": 20000000, "sha256": "d5f11c125c63aac1692b874f378d0fbd80262a3a1c3770e4ab005b2b267f8ddb"},
+    {"name": "data.012.bin", "size": 20000000, "sha256": "db17a5dead98287d3fad2e36426e249cbecd03d5d1b2e035bb267b4169eedb0e"},
+    {"name": "data.013.bin", "size": 20000000, "sha256": "cc5e2936b795bb0e255c34a880efa70ef24148deafb3dadfadaabf4e6295f2a0"},
+    {"name": "data.014.bin", "size": 20000000, "sha256": "702e233734fe49cbf7ac421b562fd2510d3652f5b04c867a2b40bd106af15770"},
+    {"name": "data.015.bin", "size": 20000000, "sha256": "40589691d36b752d5b9b6fa84436b2cda817c7de6a4f848feba46040364198b0"},
+    {"name": "data.016.bin", "size": 20000000, "sha256": "cb172b3dfb4a02fb20ec66a76d8386842d0d8683348f9504f826d303238fe5b9"},
+    {"name": "data.017.bin", "size": 20000000, "sha256": "38a1867c2345bcd0ed835e7f9320fe7ea897f6482fc69ca02d2f1a9a6094740c"},
+    {"name": "data.018.bin", "size": 20000000, "sha256": "5775d89f47b841c6dd685cdfefc2ca38fac77f848097f0afd711f9028fe747c1"},
+    {"name": "data.019.bin", "size": 20000000, "sha256": "eef3d47c4299448f4b48d96066c246de5def56ac8a96414e9bed32ecb461a10d"},
+    {"name": "data.020.bin", "size": 20000000, "sha256": "3937dc17de42043d9de165152bc4e3b7c0a95130b37554d84451dad708e2f890"},
+    {"name": "data.021.bin", "size": 20000000, "sha256": "d346d92749a2f748bbdc07b2b0d22b4890c89cd8920f670df284088931d08408"},
+    {"name": "data.022.bin", "size": 20000000, "sha256": "62070739575d409e67f2ec12e39e99e485a123cf4e63c3c2aaf8e8f6468a6c3f"},
+    {"name": "data.023.bin", "size": 20000000, "sha256": "9e7dd587c21ecfb75efaa494aa9d0f56ca3628258762f9cf20df295a55b026fd"},
+    {"name": "data.024.bin", "size": 18718970, "sha256": "65438f156db4578f5f6f3e8f5abc0b2ca659146eac369ccf9c7e6f33658b3bfa"}
+  ]},
+  "WebBuild.wasm": {"size": 75540372, "parts": [
+    {"name": "wasm.000.bin", "size": 20000000, "sha256": "9c5ccf116005e09a185d995a110a88166ac648304f3a67d3619c33f6f1849209"},
+    {"name": "wasm.001.bin", "size": 20000000, "sha256": "3b08721f0b8d5a75e254e764809a414b843820e9b5826b26cdc82eae984491fa"},
+    {"name": "wasm.002.bin", "size": 20000000, "sha256": "ccf9d23937e1512af0fadb5f7626490c85b60f5020a85306dc310cad84aa25ce"},
+    {"name": "wasm.003.bin", "size": 15540372, "sha256": "ee1ac925b068fcc5dce791d5a7ad3e7e6b67628fccb9ccbd29f619b001f43756"}
+  ]}
+}

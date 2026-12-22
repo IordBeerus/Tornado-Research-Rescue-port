@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "id": "mega-wedge-test",
+  "displayName": "Mega Wedge Test",
+  "description": "Just a preview of what mega wedges look like in game, reaching a max size of 6km/3.7 miles",
+  "location": {
+    "latitude": 35.24735,
+    "longitude": -97.72346,
+    "utcOffset": -5
+  },
+  "startDateTime": {
+    "year": 1990,
+    "month": 6,
+    "day": 21,
+    "hour": 12,
+    "minute": 0
+  },
+  "map": {
+    "widthKm": 25.0,
+    "requireExactSize": true,
+    "roadNetwork": "Simple Road Network"
+  },
+  "playerSpawn": {
+    "xM": 20000.0,
+    "yM": 20000.0
+  },
+  "environment": {
+    "useConfiguredWeatherMaps": true
+  },
+  "trackUnits": {
+    "headingConvention": "degrees-clockwise-from-north",
+    "distance": "kilometers",
+    "speed": "miles-per-hour",
+    "width": "meters",
+    "intensity": "fujita-rating",
+    "bottomRatio": "ground-width-to-top-width"
+  },
+  "tornadoes": [
+    {
+      "id": "mega-wedge",
+      "displayName": "Mega Wedge",
+      "trackFile": "tornado-1.csv",
+      "touchdownXM": 500.0,
+      "touchdownZM": 500.0,
+      "touchdownDelayMinutes": 0,
+      "windfield": {
+        "falloffFactor": 1.0,
+        "swirlRatio": 1.0,
+        "radiusOfMaxWindScale": 0.85,
+        "trailJitterScale": 0.5
+      }
+    }
+  ]
+}

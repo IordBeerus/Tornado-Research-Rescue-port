@@ -1,0 +1,11 @@
+Heading,Distance,Speed,Width,Intensity,BottomRatio,Note
+45,1,30,1000,2,.5,1km wide F2
+45,2,30,1609,3,0.7,1mi wide F3
+45,2,30,2415,4,.8,1.5mi wide F4
+45,2,30,3220,5,.85,2mi wide F5
+45,2,30,4025,5,.9,2.5mi wide F5
+45,2,30,4830,5,.95,3mi wide F5
+45,2,30,5635,5,.95,3.5mi wide F5
+45,2,30,6000,5,.95,6km wide F5
+45,2,30,6000,5,.95,
+45,3,30,0,0,.95,Rope out

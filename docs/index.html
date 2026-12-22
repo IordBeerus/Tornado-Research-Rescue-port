@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tornado: Research &amp; Rescue</title>
+<link rel="shortcut icon" href="TemplateData/favicon.ico">
+<link rel="icon" type="image/png" href="TemplateData/icon.png">
+<style>
+html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:"Courier New",monospace}
+#game{position:fixed;inset:0;width:100%;height:100%;display:block;background:#000}
+#loader{position:fixed;inset:0;z-index:5;background:#000 url(TemplateData/loading.jpg) center/cover no-repeat;transition:opacity .8s}
+@media (max-aspect-ratio:16/9){#loader{background-size:contain}}
+#loader::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.05) 55%,rgba(0,0,0,.75))}
+#bar{position:absolute;left:8%;right:8%;bottom:7%}
+#pct{color:#e8e8e8;font-size:14px;letter-spacing:2px;margin-bottom:8px;text-shadow:0 1px 3px #000;display:flex;justify-content:space-between}
+#track{height:12px;border:2px solid #cfd2cf;background:rgba(0,0,0,.55)}
+#fill{height:100%;width:0;background:#cfd2cf}
+#fs{position:fixed;right:12px;bottom:12px;z-index:3;width:34px;height:34px;border:2px solid #cfd2cf;background:rgba(0,0,0,.5);color:#cfd2cf;font:20px/30px monospace;text-align:center;cursor:pointer;opacity:.55}
+#fs:hover{opacity:1}
+#warn{position:fixed;top:0;left:0;right:0;z-index:9;display:none;color:#fff}
+#err{position:absolute;left:8%;right:8%;bottom:14%;color:#ff8a80;font-size:14px;text-shadow:0 1px 3px #000;display:none}
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="-1"></canvas>
+<div id="loader"><div id="err"></div><div id="bar"><div id="pct"><span id="msg">DOWNLOADING</span><span id="num">0%</span></div><div id="track"><div id="fill"></div></div></div></div>
+<div id="fs" title="Fullscreen">&#9974;</div>
+<div id="warn"></div>
+<script>
+var $=function(i){return document.getElementById(i)};
+var canvas=$("game"),warn=$("warn");
+function banner(msg,type){var d=document.createElement("div");d.innerHTML=msg;d.style="padding:10px;background:"+(type=="error"?"red":"#c9a400");warn.appendChild(d);warn.style.display="block";if(type!="error")setTimeout(function(){warn.removeChild(d);warn.style.display=warn.children.length?"block":"none"},5000)}
+function setProgress(p,label){var v=Math.min(100,Math.round(p*100));$("fill").style.width=v+"%";$("num").textContent=v+"%";if(label)$("msg").textContent=label}
+function fail(m){var e=$("err");e.style.display="block";e.textContent=m;$("msg").textContent="ERROR"}
+
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+
+async function loadParts(manifest){
+  var files=[["WebBuild.data","application/octet-stream"],["WebBuild.wasm","application/wasm"]];
+  var jobs=[],total=0,done=0,key="";
+  files.forEach(function(f,fi){manifest[f[0]].parts.forEach(function(p,i){jobs.push({fi:fi,i:i,p:p});total+=p.size;key+=p.sha256.slice(0,6)})});
+  var cache=null,cname="trr-"+key.slice(0,40);
+  try{if(self.caches){cache=await caches.open(cname);(await caches.keys()).forEach(function(k){if(k!=cname&&k.indexOf("trr-")==0)caches.delete(k)})}}catch(e){cache=null}
+  var blobs=files.map(function(f,fi){return new Array(manifest[f[0]].parts.length)});
+  var next=0;
+  async function one(job){
+    var url="parts/"+job.p.name,last=0;
+    for(var attempt=0;attempt<4;attempt++){
+      try{
+        var res=cache?await cache.match(url):null,fromCache=!!res;
+        if(!res){res=await fetch(url,{cache:"no-cache"});if(!res.ok)throw new Error("HTTP "+res.status)}
+        var b=await res.blob();
+        if(b.size!=job.p.size)throw new Error("size "+b.size+" != "+job.p.size);
+        if(cache&&!fromCache){try{await cache.put(url,new Response(b))}catch(e){}}
+        blobs[job.fi][job.i]=b;done+=job.p.size;setProgress(done/total,"DOWNLOADING");return;
+      }catch(e){if(attempt==3)throw new Error("Failed to download "+url+": "+e.message);await sleep(800*(attempt+1))}
+    }
+  }
+  async function worker(){while(next<jobs.length){var j=jobs[next++];await one(j)}}
+  var ws=[];for(var w=0;w<6;w++)ws.push(worker());
+  await Promise.all(ws);
+  return files.map(function(f,fi){return URL.createObjectURL(new Blob(blobs[fi],{type:f[1]}))});
+}
+
+(async function(){
+  try{
+    var manifest=await (await fetch("manifest.json",{cache:"no-cache"})).json();
+    var urls=await loadParts(manifest);
+    setProgress(0,"LOADING");
+    var config={arguments:[],dataUrl:urls[0],frameworkUrl:"Build/WebBuild.framework.js",codeUrl:urls[1],streamingAssetsUrl:"StreamingAssets",companyName:"DefaultCompany",productName:"Tornado Research and Rescue",productVersion:"1.0",showBanner:banner,cacheControl:function(){return"no-store"}};
+    var s=document.createElement("script");s.src="Build/WebBuild.loader.js";
+    s.onload=function(){
+      createUnityInstance(canvas,config,function(p){setProgress(p,p>=0.9?"STARTING":"LOADING")}).then(function(u){
+        var l=$("loader");l.style.opacity=0;setTimeout(function(){l.style.display="none"},850);
+        $("fs").onclick=function(){u.SetFullscreen(1)};
+      }).catch(function(m){fail(String(m))});
+    };
+    s.onerror=function(){fail("Could not load Build/WebBuild.loader.js")};
+    document.body.appendChild(s);
+  }catch(e){fail(String(e&&e.message||e))}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+Heading,Distance,Speed,Width,Intensity,BottomRatio,Note
+55.0,0.5,5.0334663,204,0,0.30,"6:23 PM CDT: Touchdown 2 miles SSW of Amber"
+57.0,0.5,26.5,408,0,0.30,
+59.0,1.0,26.5,622,0,0.51,
+55.0,1.0,26.5,926,1,0.58,
+48.0,1.0,26.5,1205,2,0.51,"6:32 PM CDT: F2 damage begins while crossing State Highway 92 east-northeast of Amber"
+43.0,1.0,26.5,1355,2,0.45,
+47.66,1.0,26.5,1369,3,0.48,
+48.86,1.0,26.5,1332,4,0.48,
+50.75,1.0,26.5,1287,4,0.48,"6:37 PM CDT: F4 damage begins while approaching Bridge Creek"
+49.33,1.0,26.5,1252,4,0.49,
+49.46,1.0,26.5,1152,3,0.49,
+60.1,1.0,26.5,1072,3,0.49,
+60.78,1.0,26.5,991,3,0.49,
+61.02,1.0,26.5,914,4,0.50,
+62.67,1.0,26.5,836,5,0.50,"6:46 PM CDT: First F5 damage pocket begins"
+64.38,1.0,26.5,890,5,0.51,
+58.78,1.0,26.5,1150,5,0.53,
+55.86,1.0,26.5,1422,5,0.55,"6:49 PM CDT: Enters Bridge Creek; intermittent F5 damage begins"
+56.06,1.0,26.5,1365,4,0.57,"6:51 PM CDT: Returns to the broader F4 damage corridor"
+57.61,1.0,26.5,1292,4,0.58,"Devastates Willow Lake, Southern Hills and Bridge Creek Estates"
+54.96,1.0,26.5,1292,4,0.60,
+51.52,1.0,26.5,1231,4,0.61,
+45.03,1.0,26.5,1216,5,0.62,"6:57 PM CDT: Brief embedded F5 damage pocket; the first Tornado Emergency is issued"
+54.0,1.0,26.5,1260,5,0.63,"6:58 PM CDT: Brief embedded F5 damage pocket ends"
+63.7,1.0,26.5,1390,4,0.64,
+63.8,1.0,25.0,1389,4,0.65,
+64.9,1.0,25.0,1390,4,0.66,
+71.0,1.0,25.0,1184,3,0.67,
+67.4,1.0,25.0,991,4,0.68,"7:04 PM CDT: Moves through northern Newcastle and begins weakening toward I-44"
+58.0,1.0,25.0,776,3,0.77,
+52.0,1.0,25.0,624,3,0.81,
+58.0,1.0,25.0,553,2,0.77,"7:10 PM CDT: Weakens to F2 while approaching the Canadian River"
+63.0,1.0,25.0,441,2,0.73,
+57.0,1.0,33.3,363,2,0.73,"7:12 PM CDT: Crosses the Canadian River near its narrowest and weakest phase"
+48.0,1.0,33.3,388,2,0.76,
+38.0,1.0,33.3,400,3,0.74,
+28.0,1.0,33.3,371,3,0.73,
+23.0,1.0,33.3,627,3,0.71,"7:16 PM CDT: Re-intensifies while entering western Moore"
+35.0,1.0,33.3,499,4,0.69,
+46.0,1.0,33.3,566,5,0.67,"7:19 PM CDT: Sustained F5 damage begins in Moore"
+54.43,1.0,33.3,688,5,0.66,"7:20 PM CDT: Violent damage strikes Country Place and nearby neighborhoods"
+55.76,1.0,33.3,503,5,0.65,"Intermittent F5 damage continues through Eastlake and Emerald Springs"
+62.5,1.0,33.3,575,5,0.66,
+57.01,1.0,33.3,521,4,0.66,
+51.79,1.0,33.3,580,5,0.67,
+61.79,1.0,33.3,542,5,0.67,"A narrow pocket of F5 damage occurs within the broader violent-damage corridor"
+61.06,1.0,33.3,516,4,0.68,
+55.0,1.0,33.3,495,4,0.68,
+52.0,1.0,33.3,530,4,0.73,
+48.0,1.0,23.3,508,4,0.78,"7:30 PM CDT: Crosses I-35 into south Oklahoma City; satellite tornado A11 forms nearby"
+44.0,1.0,23.3,511,4,0.79,"7:32 PM CDT: Track begins turning north"
+40.0,1.0,23.3,514,5,0.80,"An 18-ton freight car is lofted in the south Oklahoma City industrial district"
+36.0,1.0,23.3,529,4,0.81,
+32.0,1.0,23.3,529,4,0.82,
+28.0,1.0,23.3,488,5,0.83,"7:38 PM CDT: Enters Del City and devastates the Del Aire addition"
+24.0,1.0,23.3,446,3,0.83,
+20.0,1.0,23.3,435,4,0.85,"7:42 PM CDT: Turns nearly north and approaches the final rope-out phase"
+15.0,1.0,23.3,351,5,0.86,
+10.0,1.0,23.3,530,2,0.88,"7:45 PM CDT: Final rapid weakening begins near Midwest City"
+5.0,1.0,23.3,450,0,0.90,"7:47 PM CDT: Damage intensity falls below F1"
+0.0,1.0,23.3,189,0,0.90,"Final rope-out near Reno Avenue"
+0.0,0.0,0.0,0,0,0.00,"Dissipation complete"

@@ -1,0 +1,10 @@
+Heading,Distance,Speed,Width,Intensity,BottomRatio,num_subvorts,funnel_lift_height,Note
+220,1,15,20,3,.75,0,0,20m Width at F3
+220,1,15,20,4,0.75,0,0,20m Width at F4
+220,1,15,20,5,.75,0,0,20m Width at F5
+220,1,15,50,5,0.75,0,0,50m Width at F5
+220,1,15,75,5,0.75,0,0,75m Width at F5
+220,1,15,100,5,0.85,0,0,100m Width at F5
+220,1,15,150,5,0.85,0,0,150m Width at F5
+220,1,15,200,5,0.85,0,0,200m Width at F5
+220,1,15,0,0,0.85,0,0,Rope out

@@ -1,0 +1,54 @@
+{
+  "formatVersion": 1,
+  "id": "jarrell-1997",
+  "displayName": "Jarrell 1997",
+  "description": "A recreation of the May 27th 1997 Jarrell F5, also known as the Dead Man Walking tornado.",
+  "location": {
+    "latitude": 30.860757537842368, 
+    "longitude": -97.60595137889662,
+    "utcOffset": -5
+  },
+  "startDateTime": {
+    "year": 1997,
+    "month": 5,
+    "day": 27,
+    "hour": 15,
+    "minute": 05
+  },
+  "map": {
+    "widthKm": 15.0,
+    "requireExactSize": true,
+    "roadNetwork": "Simple Road Network"
+  },
+  "playerSpawn": {
+    "xM": 14000.0,
+    "yM": 11000.0
+  },
+  "environment": {
+    "useConfiguredWeatherMaps": true
+  },
+  "trackUnits": {
+    "headingConvention": "degrees-clockwise-from-north",
+    "distance": "kilometers",
+    "speed": "miles-per-hour",
+    "width": "meters",
+    "intensity": "fujita-rating",
+    "bottomRatio": "ground-width-to-top-width"
+  },
+  "tornadoes": [
+    {
+      "id": "jarrell",
+      "displayName": "Jarrell F5",
+      "trackFile": "tornado-1.csv",
+      "touchdownXM": 13000.0,
+      "touchdownZM": 13000.0,
+      "touchdownDelayMinutes": 3,
+      "windfield": {
+        "falloffFactor": 1.0,
+        "swirlRatio": 1.0,
+        "radiusOfMaxWindScale": 0.85,
+        "trailJitterScale": 0.5
+      }
+    }
+  ]
+}
