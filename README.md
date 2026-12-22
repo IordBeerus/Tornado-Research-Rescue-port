@@ -2,7 +2,9 @@
 
 Tools and Unity editor scripts used to port the Unity game to the web (Unity 6000.3, WebGPU with a WebGL 2 fallback). Ported by Milkdud.
 
-**This repo contains only the port tooling. It does not contain the game's own assets, code, shaders or textures.**
+**Play:** https://iordbeerus.github.io/Tornado-Research-Rescue-port/ (needs a recent browser with WebGPU; first load downloads ~575 MB, later visits use the browser cache).
+
+The web build lives in `docs/`: a loader page that downloads `docs/parts/*.bin` (about 20 MB each), joins them in the browser and starts Unity. `docs/manifest.json` lists each part with size and SHA-256.
 
 ## Layout
 - `unity/Editor/` - editor menu scripts (Tools > Port Fixes): patch applier, web texture compression, readable road tiles, branding, footer cleanup, diagnostics.
